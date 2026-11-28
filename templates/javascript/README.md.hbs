@@ -1,0 +1,39 @@
+# {{projectName}}
+
+A JavaScript Express.js backend boilerplate.
+
+## Quick Start
+
+```bash
+{{packageManager}} install
+{{packageManager}} run dev
+```
+
+## Available Scripts
+
+- `{{packageManager}} run dev` — Start development server with hot reload
+- `{{packageManager}} run start` — Run production server
+- `{{packageManager}} run lint` — Run ESLint
+- `{{packageManager}} run test` — Run tests
+
+## Environment Variables
+
+Copy `.env.example` to `.env` and configure:
+
+- `PORT` — Server port (default: 3000)
+- `NODE_ENV` — Environment (development/production)
+- `CLIENT_URL` — Frontend URL for CORS
+
+## Project Structure
+
+```
+src/
+├── config/         # Configuration files
+├── controllers/    # Route controllers
+├── middlewares/    # Express middlewares
+├── routes/         # Route definitions
+├── services/       # Business logic
+├── utils/          # Utility classes
+├── app.js          # Express app factory
+└── server.js       # Entry point
+```
