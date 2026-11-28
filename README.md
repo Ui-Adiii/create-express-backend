@@ -5,7 +5,7 @@ Interactive CLI to scaffold a production-ready Express.js backend.
 ## Usage
 
 ```bash
-npx create-express-backend
+npx @ui_adiii__/create-express-backend
 ```
 
 ## Features
