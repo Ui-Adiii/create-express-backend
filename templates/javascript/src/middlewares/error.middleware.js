@@ -1,6 +1,6 @@
 import AppError from '../utils/AppError.js';
 
-export const errorHandler = (err, _req, res, _next) => {
+export const errorHandler = (err, req, res, next) => {
   if (err instanceof AppError) {
     res.status(err.statusCode).json({
       status: err.status,

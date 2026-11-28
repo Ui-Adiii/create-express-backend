@@ -3,9 +3,9 @@ import AppError from '../utils/AppError.js';
 
 export const errorHandler = (
   err: Error | AppError,
-  _req: Request,
+  req: Request,
   res: Response,
-  _next: NextFunction
+  next: NextFunction
 ): void => {
   if (err instanceof AppError) {
     res.status(err.statusCode).json({
