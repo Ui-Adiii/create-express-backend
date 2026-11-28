@@ -1,6 +1,6 @@
 {
   "name": "@ui_adiii__/create-express-backend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "bin": {
     "create-express-backend": "bin/create-express-backend.js"
