@@ -1,5 +1,5 @@
-import app from './app.js';
-import { config } from './config/env.js';
+import app from './src/app.js';
+import { config } from './src/config/env.js';
 
 const PORT = config.PORT;
 

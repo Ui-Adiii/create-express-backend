@@ -27,13 +27,15 @@ Copy `.env.example` to `.env` and configure:
 ## Project Structure
 
 ```
-src/
-├── config/         # Configuration files
-├── controllers/    # Route controllers
-├── middlewares/    # Express middlewares
-├── routes/         # Route definitions
-├── services/       # Business logic
-├── utils/          # Utility classes
-├── app.js          # Express app factory
-└── server.js       # Entry point
+├── server.js              # Entry point
+├── src/
+│   ├── config/         # Configuration files
+│   ├── controllers/    # Route controllers
+│   ├── middlewares/    # Express middlewares
+│   ├── repositories/   # Data access layer
+│   ├── routes/         # Route definitions
+│   ├── services/       # Business logic
+│   ├── utils/          # Utility classes
+│   ├── validations/    # Request validations
+│   └── app.js          # Express app factory
 ```
