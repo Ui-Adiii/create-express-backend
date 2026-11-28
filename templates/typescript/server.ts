@@ -4,7 +4,7 @@ import { config } from './src/config/env.js';
 const PORT = config.PORT;
 
 const server = app.listen(PORT, () => {
-  console.log(`🚀 Server running on port ${PORT} in ${config.NODE_ENV} mode`);
+  console.log(`Server Server running on port ${PORT} in ${config.NODE_ENV} mode`);
 });
 
 const shutdown = (signal: string) => {

@@ -2,7 +2,9 @@
   "name": "create-express-backend",
   "version": "1.0.0",
   "type": "module",
-  "bin": { "create-express-backend": "bin/create-express-backend.js" },
+  "bin": {
+    "create-express-backend": "bin/create-express-backend.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsx watch src/index.ts",
@@ -21,9 +23,24 @@
     "@types/node": "^20.10.0",
     "@types/inquirer": "^9.0.7"
   },
-  "engines": { "node": ">=18" },
-  "files": ["bin", "templates"],
-  "repository": { "type": "git", "url": "https://github.com/your/repo" },
-  "keywords": ["express", "backend", "boilerplate", "generator", "scaffold", "cli"],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "templates"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ui-Adiii/create-express-backend"
+  },
+  "keywords": [
+    "express",
+    "backend",
+    "boilerplate",
+    "generator",
+    "scaffold",
+    "cli"
+  ],
   "license": "MIT"
 }

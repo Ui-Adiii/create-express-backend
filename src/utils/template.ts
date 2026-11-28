@@ -4,6 +4,7 @@ import { TemplateConfig } from '../types.js';
 
 export async function copyTemplate(config: TemplateConfig): Promise<void> {
   const { sourceDir, targetDir, placeholders } = config;
+  await fs.mkdir(targetDir, { recursive: true });
   const entries = await fs.readdir(sourceDir, { withFileTypes: true });
 
   for (const entry of entries) {
