@@ -1,11 +1,10 @@
 import { promises as fs } from 'fs';
-import { join, relative } from 'path';
+import { join } from 'path';
 export async function copyTemplate(config) {
     const { sourceDir, targetDir, placeholders } = config;
     const entries = await fs.readdir(sourceDir, { withFileTypes: true });
     for (const entry of entries) {
         const srcPath = join(sourceDir, entry.name);
-        const relPath = relative(sourceDir, srcPath);
         let destName = entry.name.replace(/\.hbs$/, '');
         destName = replacePlaceholders(destName, placeholders);
         const destPath = join(targetDir, destName);

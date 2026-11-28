@@ -1,5 +1,5 @@
 import { promises as fs } from 'fs';
-import { join, relative } from 'path';
+import { join } from 'path';
 import { TemplateConfig } from '../types.js';
 
 export async function copyTemplate(config: TemplateConfig): Promise<void> {
@@ -8,7 +8,6 @@ export async function copyTemplate(config: TemplateConfig): Promise<void> {
 
   for (const entry of entries) {
     const srcPath = join(sourceDir, entry.name);
-    const relPath = relative(sourceDir, srcPath);
     let destName = entry.name.replace(/\.hbs$/, '');
     destName = replacePlaceholders(destName, placeholders);
     const destPath = join(targetDir, destName);

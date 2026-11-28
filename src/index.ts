@@ -4,8 +4,6 @@ import { copyTemplate } from './utils/template.js';
 import { Answers } from './types.js';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
-import { existsSync } from 'fs';
-import { execa } from 'execa';
 import chalk from 'chalk';
 
 const __filename = fileURLToPath(import.meta.url);
