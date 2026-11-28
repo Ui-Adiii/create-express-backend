@@ -1,0 +1,23 @@
+{
+  "name": "create-express-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": { "create-express-backend": "bin/create-express-backend.js" },
+  "scripts": {
+    "build": "tsc && cp bin/index.js bin/create-express-backend.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "inquirer": "^9.2.0",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0",
+    "vitest": "^1.0.0",
+    "@types/node": "^20.10.0",
+    "@types/inquirer": "^9.0.7"
+  },
+  "engines": { "node": ">=18" }
+}
