@@ -21,7 +21,7 @@ const questions = [
     message: 'What is your project name?',
     validate: (input: string) => {
       if (!input.trim()) return 'Project name is required';
-      if (!/^[a-z0-9-_.]+$/i.test(input)) return 'Use only letters, numbers, hyphens, underscores';
+      if (input !== '.' && !/^[a-z0-9-_.]+$/i.test(input)) return 'Use only letters, numbers, hyphens, underscores';
       return true;
     },
   },

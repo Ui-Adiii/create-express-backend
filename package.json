@@ -1,9 +1,9 @@
 {
   "name": "@ui_adiii__/create-express-backend",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "type": "module",
   "bin": {
-    "create-express-backend": "bin/create-express-backend.js"
+    "create-express-backend": "bin/index.js"
   },
   "scripts": {
     "build": "tsc",
