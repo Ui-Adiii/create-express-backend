@@ -21,7 +21,7 @@ const questions = [
     message: 'What is your project name?',
     validate: (input: string) => {
       if (!input.trim()) return 'Project name is required';
-      if (!/^[a-z0-9-_]+$/i.test(input)) return 'Use only letters, numbers, hyphens, underscores';
+      if (!/^[a-z0-9-_.]+$/i.test(input)) return 'Use only letters, numbers, hyphens, underscores';
       return true;
     },
   },
@@ -70,9 +70,14 @@ async function main(): Promise<void> {
 
   while (true) {
     answers = await prompt(questions) as Answers;
-    targetDir = resolve(cwd, answers.projectName);
+    if (answers.projectName !== ".") {
+      targetDir = resolve(cwd, answers.projectName);
+    }
+    else { 
+      targetDir = resolve(cwd);
+    }
 
-    if (existsSync(targetDir)) {
+    if (existsSync(targetDir) && answers.projectName !== ".") {
       const { overwrite } = await prompt([
         {
           type: 'confirm',
